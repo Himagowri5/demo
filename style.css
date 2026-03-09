@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+/* LOGIN PAGE */
+
+.login-container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.login-container input{
+    padding:10px;
+    margin:10px;
+    width:200px;
+}
+
+.login-container button{
+    padding:10px 20px;
+    background:#007bff;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+/* HOME PAGE */
+
+.home{
+    display:none;
+    height:100vh;
+    background:white;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+}
